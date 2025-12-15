@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RestaurantePRO | Sistema de Gestão Completo para Restaurantes</title>
+    <meta name="description" content="O sistema de gestão mais completo para restaurantes. Controle mesas, pedidos, estoque, financeiro e delivery em uma única plataforma. Aumente seu faturamento em até 40%.">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- URGÊNCIA FLUTUANTE -->
+    <div class="urgency-bar">
+        <span class="pulse"></span>
+        <strong>OFERTA LIMITADA:</strong> 73% OFF + 3 meses grátis para os próximos <span id="countdown-spots">17</span> restaurantes
+        <span class="timer" id="countdown">23:59:47</span>
+    </div>
+
+    <!-- HERO SECTION - CINEMATOGRÁFICA -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <div class="badge-top">
+                <span class="badge-icon">🏆</span>
+                <span>+2.847 Restaurantes Já Usam</span>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="title-line-1">TRANSFORME SEU</span>
+                <span class="title-line-2">RESTAURANTE</span>
+                <span class="title-line-3">EM UMA <span class="highlight">MÁQUINA DE LUCROS</span></span>
+            </h1>
+
+            <p class="hero-subtitle">
+                O sistema de gestão que <strong>elimina o caos</strong> da sua operação e
+                <strong>aumenta seu faturamento em até 40%</strong> nos primeiros 90 dias.
+            </p>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">40%</span>
+                    <span class="stat-label">Aumento médio no faturamento</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">67%</span>
+                    <span class="stat-label">Redução de desperdício</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">3x</span>
+                    <span class="stat-label">Mais velocidade no atendimento</span>
+                </div>
+            </div>
+
+            <div class="hero-cta">
+                <a href="#pricing" class="btn-primary">
+                    <span class="btn-icon">🚀</span>
+                    TESTAR GRÁTIS POR 14 DIAS
+                    <span class="btn-arrow">→</span>
+                </a>
+                <p class="cta-subtext">Sem cartão de crédito • Cancele quando quiser</p>
+            </div>
+
+            <div class="hero-brands">
+                <p>Usado por restaurantes premiados:</p>
+                <div class="brands-logos">
+                    <span>🍽️ Bistrô Paris</span>
+                    <span>🍕 Pizzaria Napoli</span>
+                    <span>🍣 Sushi Master</span>
+                    <span>🥩 Churrascaria Premium</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-mockup">
+            <div class="mockup-container">
+                <div class="mockup-screen">
+                    <div class="screen-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="screen-title">RestaurantePRO Dashboard</span>
+                    </div>
+                    <div class="screen-content">
+                        <div class="dashboard-preview">
+                            <div class="dash-stat">
+                                <span class="dash-icon">💰</span>
+                                <span class="dash-value">R$ 47.832</span>
+                                <span class="dash-label">Faturamento Hoje</span>
+                                <span class="dash-trend up">↑ 23%</span>
+                            </div>
+                            <div class="dash-stat">
+                                <span class="dash-icon">🍽️</span>
+                                <span class="dash-value">127</span>
+                                <span class="dash-label">Pedidos</span>
+                                <span class="dash-trend up">↑ 15%</span>
+                            </div>
+                            <div class="dash-stat">
+                                <span class="dash-icon">⭐</span>
+                                <span class="dash-value">4.9</span>
+                                <span class="dash-label">Avaliação</span>
+                                <span class="dash-trend up">↑ 0.3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMA / DOR -->
+    <section class="pain-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon">😰</span>
+                Você Reconhece Essas Situações?
+            </h2>
+
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <div class="pain-icon">📋</div>
+                    <h3>Pedidos Perdidos</h3>
+                    <p>Anotações em papel que somem, erros de comunicação entre salão e cozinha, clientes insatisfeitos...</p>
+                    <div class="pain-impact">Prejuízo médio: R$ 2.400/mês</div>
+                </div>
+
+                <div class="pain-card">
+                    <div class="pain-icon">📦</div>
+                    <h3>Estoque Descontrolado</h3>
+                    <p>Ingredientes vencendo, falta de produtos na hora do pico, compras emergenciais com preço alto...</p>
+                    <div class="pain-impact">Prejuízo médio: R$ 3.800/mês</div>
+                </div>
+
+                <div class="pain-card">
+                    <div class="pain-icon">💸</div>
+                    <h3>Dinheiro Sumindo</h3>
+                    <p>Não sabe quanto entra e sai, funcionário pegando do caixa, sem controle de despesas...</p>
+                    <div class="pain-impact">Prejuízo médio: R$ 5.200/mês</div>
+                </div>
+
+                <div class="pain-card">
+                    <div class="pain-icon">😫</div>
+                    <h3>Estresse Constante</h3>
+                    <p>Trabalhando 14h por dia, sem férias há anos, apagando incêndios o tempo todo...</p>
+                    <div class="pain-impact">Custo: Sua saúde e família</div>
+                </div>
+            </div>
+
+            <div class="pain-total">
+                <div class="total-box">
+                    <span class="total-label">PREJUÍZO TOTAL ESTIMADO:</span>
+                    <span class="total-value">R$ 11.400/mês</span>
+                    <span class="total-year">ou R$ 136.800 por ano jogados no lixo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUÇÃO - APRESENTAÇÃO CINEMATOGRÁFICA -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="solution-intro">
+                <span class="solution-badge">A SOLUÇÃO</span>
+                <h2 class="solution-title">
+                    Apresentamos o <span class="brand">RestaurantePRO</span>
+                </h2>
+                <p class="solution-subtitle">
+                    O sistema de gestão que <strong>unifica toda sua operação</strong> em uma única plataforma inteligente,
+                    eliminando o caos e transformando seu restaurante em um negócio altamente lucrativo.
+                </p>
+            </div>
+
+            <div class="features-showcase">
+                <div class="feature-main">
+                    <div class="feature-visual">
+                        <div class="visual-frame">
+                            <div class="frame-content">
+                                <div class="module-grid">
+                                    <div class="module active">
+                                        <span class="module-icon">🍽️</span>
+                                        <span class="module-name">Mesas</span>
+                                    </div>
+                                    <div class="module">
+                                        <span class="module-icon">📝</span>
+                                        <span class="module-name">Pedidos</span>
+                                    </div>
+                                    <div class="module">
+                                        <span class="module-icon">👨‍🍳</span>
+                                        <span class="module-name">Cozinha</span>
+                                    </div>
+                                    <div class="module">
+                                        <span class="module-icon">📦</span>
+                                        <span class="module-name">Estoque</span>
+                                    </div>
+                                    <div class="module">
+                                        <span class="module-icon">💰</span>
+                                        <span class="module-name">Financeiro</span>
+                                    </div>
+                                    <div class="module">
+                                        <span class="module-icon">🛵</span>
+                                        <span class="module-name">Delivery</span>
+                                    </div>
+                                    <div class="module">
+                                        <span class="module-icon">📊</span>
+                                        <span class="module-name">Relatórios</span>
+                                    </div>
+                                    <div class="module">
+                                        <span class="module-icon">👥</span>
+                                        <span class="module-name">Clientes</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WIKIHOW - COMO FUNCIONA -->
+    <section class="wikihow-section">
+        <div class="container">
+            <div class="wikihow-header">
+                <span class="wikihow-badge">📖 GUIA PASSO A PASSO</span>
+                <h2 class="wikihow-title">Como o RestaurantePRO Transforma Seu Negócio</h2>
+                <p class="wikihow-subtitle">Veja na prática como cada módulo funciona e gera resultados</p>
+            </div>
+
+            <!-- PASSO 1 -->
+            <div class="wikihow-step">
+                <div class="step-number">
+                    <span>1</span>
+                </div>
+                <div class="step-content">
+                    <h3 class="step-title">
+                        <span class="step-icon">🍽️</span>
+                        Controle de Mesas em Tempo Real
+                    </h3>
+                    <div class="step-body">
+                        <div class="step-visual">
+                            <div class="table-map">
+                                <div class="table occupied">
+                                    <span class="table-num">01</span>
+                                    <span class="table-status">4 pessoas • R$ 287</span>
+                                    <span class="table-time">45min</span>
+                                </div>
+                                <div class="table available">
+                                    <span class="table-num">02</span>
+                                    <span class="table-status">Disponível</span>
+                                </div>
+                                <div class="table reserved">
+                                    <span class="table-num">03</span>
+                                    <span class="table-status">Reservado 20h</span>
+                                </div>
+                                <div class="table occupied">
+                                    <span class="table-num">04</span>
+                                    <span class="table-status">2 pessoas • R$ 156</span>
+                                    <span class="table-time">23min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-info">
+                            <ul class="step-benefits">
+                                <li><span class="check">✓</span> Visualize todas as mesas em um mapa interativo</li>
+                                <li><span class="check">✓</span> Saiba exatamente quanto tempo cada mesa está ocupada</li>
+                                <li><span class="check">✓</span> Gerencie reservas e lista de espera automaticamente</li>
+                                <li><span class="check">✓</span> Aumente a rotatividade em até 35%</li>
+                            </ul>
+                            <div class="step-result">
+                                <span class="result-label">RESULTADO:</span>
+                                <span class="result-value">+R$ 4.200/mês em faturamento</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-tip">
+                        <span class="tip-icon">💡</span>
+                        <strong>DICA PRO:</strong> Configure alertas para mesas paradas há mais de 2h sem consumo adicional.
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASSO 2 -->
+            <div class="wikihow-step">
+                <div class="step-number">
+                    <span>2</span>
+                </div>
+                <div class="step-content">
+                    <h3 class="step-title">
+                        <span class="step-icon">📝</span>
+                        Pedidos Direto no Tablet (Zero Erro)
+                    </h3>
+                    <div class="step-body">
+                        <div class="step-visual">
+                            <div class="order-flow">
+                                <div class="flow-step">
+                                    <div class="flow-icon">📱</div>
+                                    <span>Garçom anota no tablet</span>
+                                </div>
+                                <div class="flow-arrow">→</div>
+                                <div class="flow-step">
+                                    <div class="flow-icon">🖨️</div>
+                                    <span>Imprime na cozinha</span>
+                                </div>
+                                <div class="flow-arrow">→</div>
+                                <div class="flow-step">
+                                    <div class="flow-icon">👨‍🍳</div>
+                                    <span>Chef prepara</span>
+                                </div>
+                                <div class="flow-arrow">→</div>
+                                <div class="flow-step done">
+                                    <div class="flow-icon">✅</div>
+                                    <span>Cliente satisfeito</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-info">
+                            <ul class="step-benefits">
+                                <li><span class="check">✓</span> Elimina 100% dos erros de anotação</li>
+                                <li><span class="check">✓</span> Pedido vai direto para cozinha em 2 segundos</li>
+                                <li><span class="check">✓</span> Sugestões automáticas de venda adicional</li>
+                                <li><span class="check">✓</span> Funciona offline (sem depender de internet)</li>
+                            </ul>
+                            <div class="step-result">
+                                <span class="result-label">RESULTADO:</span>
+                                <span class="result-value">-67% em reclamações de clientes</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-warning">
+                        <span class="warning-icon">⚠️</span>
+                        <strong>ATENÇÃO:</strong> Restaurantes que usam anotação em papel perdem em média R$ 2.400/mês com erros.
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASSO 3 -->
+            <div class="wikihow-step">
+                <div class="step-number">
+                    <span>3</span>
+                </div>
+                <div class="step-content">
+                    <h3 class="step-title">
+                        <span class="step-icon">📦</span>
+                        Estoque Inteligente com Alertas Automáticos
+                    </h3>
+                    <div class="step-body">
+                        <div class="step-visual">
+                            <div class="stock-dashboard">
+                                <div class="stock-item critical">
+                                    <span class="stock-icon">🥩</span>
+                                    <span class="stock-name">Picanha</span>
+                                    <span class="stock-qty">2.3kg</span>
+                                    <span class="stock-alert">⚠️ CRÍTICO</span>
+                                </div>
+                                <div class="stock-item warning">
+                                    <span class="stock-icon">🧀</span>
+                                    <span class="stock-name">Queijo</span>
+                                    <span class="stock-qty">4.5kg</span>
+                                    <span class="stock-alert">📢 Repor</span>
+                                </div>
+                                <div class="stock-item ok">
+                                    <span class="stock-icon">🍅</span>
+                                    <span class="stock-name">Tomate</span>
+                                    <span class="stock-qty">12kg</span>
+                                    <span class="stock-alert">✅ OK</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-info">
+                            <ul class="step-benefits">
+                                <li><span class="check">✓</span> Alertas automáticos de estoque baixo</li>
+                                <li><span class="check">✓</span> Controle de validade com aviso antecipado</li>
+                                <li><span class="check">✓</span> Sugestão de compras baseada em histórico</li>
+                                <li><span class="check">✓</span> Integração com fornecedores</li>
+                            </ul>
+                            <div class="step-result">
+                                <span class="result-label">RESULTADO:</span>
+                                <span class="result-value">-R$ 3.800/mês em desperdício</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASSO 4 -->
+            <div class="wikihow-step">
+                <div class="step-number">
+                    <span>4</span>
+                </div>
+                <div class="step-content">
+                    <h3 class="step-title">
+                        <span class="step-icon">💰</span>
+                        Financeiro Completo em Tempo Real
+                    </h3>
+                    <div class="step-body">
+                        <div class="step-visual">
+                            <div class="finance-preview">
+                                <div class="finance-metric">
+                                    <span class="metric-label">Faturamento Hoje</span>
+                                    <span class="metric-value green">R$ 12.847</span>
+                                </div>
+                                <div class="finance-metric">
+                                    <span class="metric-label">Custos</span>
+                                    <span class="metric-value red">R$ 4.230</span>
+                                </div>
+                                <div class="finance-metric highlight">
+                                    <span class="metric-label">Lucro Líquido</span>
+                                    <span class="metric-value gold">R$ 8.617</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-info">
+                            <ul class="step-benefits">
+                                <li><span class="check">✓</span> DRE automático diário, semanal e mensal</li>
+                                <li><span class="check">✓</span> Controle de caixa com fechamento automático</li>
+                                <li><span class="check">✓</span> Gestão de contas a pagar e receber</li>
+                                <li><span class="check">✓</span> Relatórios para contador em 1 clique</li>
+                            </ul>
+                            <div class="step-result">
+                                <span class="result-label">RESULTADO:</span>
+                                <span class="result-value">100% de controle sobre seu dinheiro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASSO 5 -->
+            <div class="wikihow-step">
+                <div class="step-number">
+                    <span>5</span>
+                </div>
+                <div class="step-content">
+                    <h3 class="step-title">
+                        <span class="step-icon">🛵</span>
+                        Delivery Integrado (iFood, Rappi, 99Food)
+                    </h3>
+                    <div class="step-body">
+                        <div class="step-visual">
+                            <div class="delivery-integrations">
+                                <div class="integration">
+                                    <span class="int-logo">🔴</span>
+                                    <span class="int-name">iFood</span>
+                                    <span class="int-status connected">Conectado</span>
+                                </div>
+                                <div class="integration">
+                                    <span class="int-logo">🟠</span>
+                                    <span class="int-name">Rappi</span>
+                                    <span class="int-status connected">Conectado</span>
+                                </div>
+                                <div class="integration">
+                                    <span class="int-logo">🟡</span>
+                                    <span class="int-name">99Food</span>
+                                    <span class="int-status connected">Conectado</span>
+                                </div>
+                                <div class="integration">
+                                    <span class="int-logo">📱</span>
+                                    <span class="int-name">WhatsApp</span>
+                                    <span class="int-status connected">Conectado</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-info">
+                            <ul class="step-benefits">
+                                <li><span class="check">✓</span> Todos os pedidos em uma única tela</li>
+                                <li><span class="check">✓</span> Cardápio sincronizado automaticamente</li>
+                                <li><span class="check">✓</span> Impressão automática na cozinha</li>
+                                <li><span class="check">✓</span> Acompanhamento de entregadores</li>
+                            </ul>
+                            <div class="step-result">
+                                <span class="result-label">RESULTADO:</span>
+                                <span class="result-value">+45% em vendas delivery</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="wikihow-conclusion">
+                <div class="conclusion-box">
+                    <h3>Resultado Após 90 Dias:</h3>
+                    <div class="conclusion-stats">
+                        <div class="conc-stat">
+                            <span class="conc-value">+40%</span>
+                            <span class="conc-label">Faturamento</span>
+                        </div>
+                        <div class="conc-stat">
+                            <span class="conc-value">-67%</span>
+                            <span class="conc-label">Desperdício</span>
+                        </div>
+                        <div class="conc-stat">
+                            <span class="conc-value">3x</span>
+                            <span class="conc-label">Mais Rápido</span>
+                        </div>
+                        <div class="conc-stat">
+                            <span class="conc-value">4h</span>
+                            <span class="conc-label">Menos Trabalho/dia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROVA SOCIAL -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-icon">⭐</span>
+                O Que Nossos Clientes Dizem
+            </h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card featured">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Em 3 meses, meu faturamento subiu de R$ 45.000 para R$ 68.000.
+                        O controle de estoque sozinho me economiza R$ 4.000 por mês.
+                        <strong>Melhor investimento que fiz no meu restaurante.</strong>"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍🍳</div>
+                        <div class="author-info">
+                            <span class="author-name">Carlos Mendes</span>
+                            <span class="author-business">Restaurante Sabor & Arte - SP</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-result">
+                        <span class="result-tag">+51% faturamento</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Antes eu trabalhava 14h por dia e vivia estressado. Agora consigo sair às 18h
+                        e acompanho tudo pelo celular. <strong>Voltei a ter vida fora do restaurante.</strong>"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍🍳</div>
+                        <div class="author-info">
+                            <span class="author-name">Ana Paula Silva</span>
+                            <span class="author-business">Bistrô da Ana - RJ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "O módulo de delivery mudou meu jogo. Antes perdia pedidos do iFood.
+                        Agora tudo integrado e <strong>delivery cresceu 78% em 2 meses.</strong>"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍💼</div>
+                        <div class="author-info">
+                            <span class="author-name">Roberto Almeida</span>
+                            <span class="author-business">Pizzaria Forno de Lenha - MG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trust-badges">
+                <div class="trust-item">
+                    <span class="trust-number">2.847+</span>
+                    <span class="trust-label">Restaurantes Ativos</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-number">4.9/5</span>
+                    <span class="trust-label">Avaliação Média</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-number">R$ 127M+</span>
+                    <span class="trust-label">Processados/mês</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-number">99.9%</span>
+                    <span class="trust-label">Uptime</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREÇOS -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="pricing-header">
+                <span class="pricing-badge">💰 OFERTA ESPECIAL</span>
+                <h2 class="pricing-title">Escolha Seu Plano</h2>
+                <p class="pricing-subtitle">Todos os planos incluem 14 dias grátis + suporte completo</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- PLANO BÁSICO -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <span class="plan-name">Básico</span>
+                        <span class="plan-desc">Para restaurantes pequenos</span>
+                    </div>
+                    <div class="plan-price">
+                        <span class="price-old">R$ 297</span>
+                        <span class="price-current">R$ <strong>97</strong>/mês</span>
+                        <span class="price-savings">Economia de R$ 200/mês</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> Até 20 mesas</li>
+                        <li><span class="check">✓</span> Controle de pedidos</li>
+                        <li><span class="check">✓</span> Estoque básico</li>
+                        <li><span class="check">✓</span> Relatórios simples</li>
+                        <li><span class="check">✓</span> 1 usuário</li>
+                        <li class="disabled"><span class="x">✗</span> Delivery integrado</li>
+                        <li class="disabled"><span class="x">✗</span> Financeiro completo</li>
+                    </ul>
+                    <a href="#" class="plan-cta">COMEÇAR GRÁTIS</a>
+                </div>
+
+                <!-- PLANO PROFISSIONAL -->
+                <div class="pricing-card featured">
+                    <div class="plan-badge">🔥 MAIS POPULAR</div>
+                    <div class="plan-header">
+                        <span class="plan-name">Profissional</span>
+                        <span class="plan-desc">Para restaurantes em crescimento</span>
+                    </div>
+                    <div class="plan-price">
+                        <span class="price-old">R$ 497</span>
+                        <span class="price-current">R$ <strong>197</strong>/mês</span>
+                        <span class="price-savings">Economia de R$ 300/mês</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> Mesas ilimitadas</li>
+                        <li><span class="check">✓</span> Controle de pedidos avançado</li>
+                        <li><span class="check">✓</span> Estoque completo com alertas</li>
+                        <li><span class="check">✓</span> Relatórios avançados</li>
+                        <li><span class="check">✓</span> 5 usuários</li>
+                        <li><span class="check">✓</span> Delivery integrado (iFood, Rappi)</li>
+                        <li><span class="check">✓</span> Financeiro completo</li>
+                        <li><span class="check">✓</span> Suporte prioritário</li>
+                    </ul>
+                    <a href="#" class="plan-cta primary">COMEÇAR GRÁTIS</a>
+                    <p class="plan-guarantee">✅ Garantia de 30 dias ou seu dinheiro de volta</p>
+                </div>
+
+                <!-- PLANO ENTERPRISE -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <span class="plan-name">Enterprise</span>
+                        <span class="plan-desc">Para redes e franquias</span>
+                    </div>
+                    <div class="plan-price">
+                        <span class="price-old">R$ 997</span>
+                        <span class="price-current">R$ <strong>397</strong>/mês</span>
+                        <span class="price-savings">Economia de R$ 600/mês</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> Tudo do Profissional</li>
+                        <li><span class="check">✓</span> Multi-unidades</li>
+                        <li><span class="check">✓</span> Usuários ilimitados</li>
+                        <li><span class="check">✓</span> API completa</li>
+                        <li><span class="check">✓</span> Gerente de sucesso dedicado</li>
+                        <li><span class="check">✓</span> Treinamento presencial</li>
+                        <li><span class="check">✓</span> SLA 99.99%</li>
+                    </ul>
+                    <a href="#" class="plan-cta">FALAR COM CONSULTOR</a>
+                </div>
+            </div>
+
+            <div class="pricing-guarantee">
+                <div class="guarantee-box">
+                    <span class="guarantee-icon">🛡️</span>
+                    <div class="guarantee-content">
+                        <h4>Garantia Incondicional de 30 Dias</h4>
+                        <p>Se você não ficar 100% satisfeito com o RestaurantePRO, devolvemos todo seu dinheiro. Sem perguntas, sem burocracia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Perguntas Frequentes</h2>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4 class="faq-question">
+                        <span class="faq-icon">+</span>
+                        Preciso de internet para usar?
+                    </h4>
+                    <p class="faq-answer">O sistema funciona mesmo offline. Quando a internet voltar, sincroniza automaticamente. Zero risco de perder pedidos.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">
+                        <span class="faq-icon">+</span>
+                        Funciona no meu celular?
+                    </h4>
+                    <p class="faq-answer">Sim! App disponível para Android e iOS. Acompanhe seu restaurante de qualquer lugar, a qualquer hora.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">
+                        <span class="faq-icon">+</span>
+                        Quanto tempo para implementar?
+                    </h4>
+                    <p class="faq-answer">Em média 2 horas. Nossa equipe configura tudo para você e treina sua equipe sem custo adicional.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">
+                        <span class="faq-icon">+</span>
+                        Posso cancelar quando quiser?
+                    </h4>
+                    <p class="faq-answer">Sim, sem multas ou taxas. Mas 97% dos clientes renovam porque veem resultados reais.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">
+                        <span class="faq-icon">+</span>
+                        Integra com meu sistema atual?
+                    </h4>
+                    <p class="faq-answer">Integramos com iFood, Rappi, 99Food, Stone, Cielo, PagSeguro e mais de 50 parceiros.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">
+                        <span class="faq-icon">+</span>
+                        Meus dados estão seguros?
+                    </h4>
+                    <p class="faq-answer">100%. Usamos criptografia bancária (SSL 256-bit) e backup automático diário na nuvem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">
+                    Pronto Para Transformar Seu Restaurante?
+                </h2>
+                <p class="cta-subtitle">
+                    Junte-se a <strong>2.847 restaurantes</strong> que já aumentaram seu faturamento com o RestaurantePRO
+                </p>
+
+                <div class="cta-buttons">
+                    <a href="#pricing" class="btn-primary large">
+                        🚀 COMEÇAR TESTE GRÁTIS DE 14 DIAS
+                    </a>
+                </div>
+
+                <div class="cta-features">
+                    <span>✓ Sem cartão de crédito</span>
+                    <span>✓ Configuração em 2 horas</span>
+                    <span>✓ Suporte 24/7</span>
+                    <span>✓ Cancele quando quiser</span>
+                </div>
+
+                <div class="cta-urgency">
+                    <span class="urgency-icon">⏰</span>
+                    <span>Oferta de 73% OFF expira em <strong id="final-countdown">23:59:47</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>RestaurantePRO</h3>
+                    <p>O sistema de gestão que transforma restaurantes em máquinas de lucro.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Suporte</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-contact">
+                    <p>📧 contato@restaurantepro.com.br</p>
+                    <p>📞 (11) 4002-8922</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 RestaurantePRO. Todos os direitos reservados.</p>
+                <p class="credits">Criado por <strong>Rafael Gouvêia</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
